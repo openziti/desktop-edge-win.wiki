@@ -23,6 +23,7 @@ During usage if a service is not accessible it's most often (but not always) bec
 1. Open the Ziti Desktop Edge for Windows UI and make sure an identity shows up.
 1. Looking at the identity and make sure the services count is greater than 0. If no services show up the overlay network configuration is incorrect and needs correction.
 1. Looking at the identity make sure the name of the identity is the one expected to see
+1. Looking at the identity - verify the toggle 
 1. Click on the identity - the identity details card will pop up. Look at the services listed and make sure the service you expect to see is there
 1. Verify the service does not have a warning sign displayed. A warning sign will generally mean the network configuration is incorrect and more than one service will have the same intercept hostname and port specified. Update one or both services accordingly.
 
@@ -35,6 +36,7 @@ During usage if a service is not accessible it's most often (but not always) bec
     This situation is entirely an overlay configuration issue. Grant the identity access to one or more Edge Routers
 
 1. Look through the logs to see if there are any ERROR or WARNING messages that stand out - file an issue accordingly
+1. Make sure the version of the controller is the same as the version of the router
 
 # Log Files:
 
