@@ -45,6 +45,12 @@ The logs can all be collected using the UI by going to Main Menu -> Feedback. Yo
 
 The log files from the service require administrator privilege to access and are located at: `%windir%\system32\config\systemprofile\AppData\Roaming\NetFoundry`
 
+# No Network Access (apparently) after Ziti Service Crash
+
+Though clearly we aspire to never allow the service to crash we are still actively and heavily developing features. Sometimes this forward progress results in hard crashes in the ziti service. If this occurs _and_ if you change networks so that the previous DNS server does not exist you may experience a situation where it appears that you have no network access whatsoever. If that occurs run this powershell snippet to reset your network interfaces:
+`Get-NetIPInterface | ForEach-Object { Set-DnsClientServerAddress -InterfaceIndex $_.ifIndex -ResetServerAddresses }`
+This is a known issue which should not happen but can and does infrequently happen. We are working on resolving this issue in future releases.
+
 # Known Issues:
 
 * [#138](https://github.com/openziti/desktop-edge-win/issues/138)
