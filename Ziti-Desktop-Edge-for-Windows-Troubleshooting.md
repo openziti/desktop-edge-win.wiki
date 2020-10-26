@@ -37,6 +37,7 @@ During usage if a service is not accessible it's most often (but not always) bec
 
 1. Look through the logs to see if there are any ERROR or WARNING messages that stand out - file an issue accordingly
 1. Make sure the version of the controller is the same as the version of the router. Older routers with newer controllers or vice versa can sometimes contain incompatibilities. To rule these out it's best to ensure the versions are the same.
+1. Verify the type of termination of the service in question. Is it router-terminated or hosted by an identity? If hosted by an identity - is the identity connected? If hosted but the identity is not able to dial the service you will see an error such as: lib/ziti_tunnel_cbs.c:25 on_ziti_connect(): ziti dial failed: Connection closed`
 
 # Log Files:
 
