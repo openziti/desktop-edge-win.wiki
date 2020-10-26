@@ -36,7 +36,7 @@ During usage if a service is not accessible it's most often (but not always) bec
     This situation is entirely an overlay configuration issue. Grant the identity access to one or more Edge Routers
 
 1. Look through the logs to see if there are any ERROR or WARNING messages that stand out - file an issue accordingly
-1. Make sure the version of the controller is the same as the version of the router
+1. Make sure the version of the controller is the same as the version of the router. Older routers with newer controllers or vice versa can sometimes contain incompatibilities. To rule these out it's best to ensure the versions are the same.
 
 # Log Files:
 
