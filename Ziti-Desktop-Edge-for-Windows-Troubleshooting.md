@@ -15,7 +15,23 @@ If the service fails during startup the Ziti Network will not be available and t
 
 # Usage:
 
-During usage if a service is not accessible it's most often (but not always) because of network configuration as opposed to a bug in the client. Here's a list of common troubleshooting scenarios
+During usage if a service is not accessible it's most often (but not always) because of network configuration as opposed to a bug in the client. Here's a list of actions to perform to to troubleshoot a client that doesn't seem to be working.
+
+## Basic Troubleshooting:
+
+1. verify you're running the latest version of the Ziti Desktop for Windows. Click on Main Menu and look to see if there is an update available. If there is go to https://github.com/openziti/desktop-edge-win/releases and download the latest version.
+1. Open the Ziti Desktop Edge for Windows UI and make sure an identity shows up.
+1. Looking at the identity and make sure the services count is greater than 0. If no services show up the overlay network configuration is incorrect and needs correction.
+1. Looking at the identity make sure the name of the identity is the one expected to see
+1. Click on the identity - the identity details card will pop up. Look at the services listed and make sure the service you expect to see is there
+1. Verify the service does not have a warning sign displayed. A warning sign will generally mean the network configuration is incorrect and more than one service will have the same intercept hostname and port specified. Update one or both services accordingly.
+
+## Advanced Troubleshooting:
+
+1. 
+
+
+
 
 
 # Log Files:
