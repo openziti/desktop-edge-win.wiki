@@ -31,7 +31,8 @@ During usage if a service is not accessible it's most often (but not always) bec
 1. The most difficult error to troubleshoot is when the policies in place do not allow for the client to connect to any edge routers. Currently this error will only be seen in the `cziti.log`. This line will be shown: 
 
     [     3715.881] ERROR   ziti-sdk:deps/ziti-sdk-c/library/connect.c:230 connect_get_net_session_cb(): failed to load service[httpbin_preupdate_name_change]: NO_EDGE_ROUTERS_AVAILABLE(No edge routers are assigned and online to handle the requested connection)
-This situation is entirely an overlay configuration issue. Grant the identity access to one or more Edge Routers
+
+    This situation is entirely an overlay configuration issue. Grant the identity access to one or more Edge Routers
 
 1. Look through the logs to see if there are any ERROR or WARNING messages that stand out - file an issue accordingly
 
