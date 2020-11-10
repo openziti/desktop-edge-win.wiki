@@ -40,6 +40,13 @@ During usage if a service is not accessible it's most often (but not always) bec
 
 The logs can all be collected using the UI by going to Main Menu -> Feedback. You'll get the latest logs attached to an email ready to be sent off for support. Sometimes more logs might be required. These logs can be collected by running the `collect-logs.ps1` script located in the installation folder of the Ziti Desktop Edge for Windows.
 
+If you get an error running the ps1 file - it's likely due to your execution policy. You should be able to work around this by running these two commands around `collect-logs.ps1`:
+
+    $currentPolicy=$(Get-ExecutionPolicy)
+    Set-ExecutionPolicy RemoteSigned
+    Set-ExecutionPolicy $currentPolicy
+
+
 The log files from the service require administrator privilege to access and are located at: `%windir%\system32\config\systemprofile\AppData\Roaming\NetFoundry`
 
 # No Network Access (apparently) after Ziti Service Crash
