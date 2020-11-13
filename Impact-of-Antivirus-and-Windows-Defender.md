@@ -5,7 +5,6 @@ The Ziti Desktop Edge for Windows provides a local DNS server in order to provid
 
     * open a command window as administrator (if possible)
     * ensure the correct services are started by running: `net start`. At the end of the list you should see these two services listed: "Ziti Desktop Edge Service" and "Ziti Desktop Monitor Service".
-
         * If they are not listed start them by typing `net start ziti` and `net start ziti-montitor` (if you could not run as administrator this command will likely result in an error response)
 
 * find the DNS server by typing `ipconfig /all` and finding the "DNS Servers". You should see a section similar to this:
@@ -27,3 +26,4 @@ The Ziti Desktop Edge for Windows provides a local DNS server in order to provid
 
 * If you do not see this or you get an error response - stop the Ziti data service by issuing: `net stop ziti` (again this command will fail if you are not administrator)
 
+If you continue to have problems - please ask a question over in [Discourse](https://openziti.discourse.group/) to get more help
