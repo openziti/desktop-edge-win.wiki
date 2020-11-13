@@ -26,3 +26,4 @@ The Ziti Desktop Edge for Windows provides a local DNS server in order to provid
         Address:  140.82.112.4
 
 * If you do not see this or you get an error response - stop the Ziti data service by issuing: `net stop ziti` (again this command will fail if you are not administrator)
+
