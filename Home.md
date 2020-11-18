@@ -2,4 +2,8 @@ Welcome to the desktop-edge-win wiki! This is still a WIP and will evolve throug
 
 If you have landed here perhaps you're looking for:
 
-[Troubleshooting Help?](Ziti-Desktop-Edge-for-Windows-Troubleshooting)
+[General troubleshooting Help?](Ziti-Desktop-Edge-for-Windows-Troubleshooting)
+* [How antivirus might get in the way?](Impact-of-Antivirus-and-Windows-Defender)
+
+[Architectural Overview](Architectural-Overview)
+* [How automatic update works](Automatic-Update)
