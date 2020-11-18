@@ -1,4 +1,4 @@
-There are three main components to the Ziti Desktop Edge for Windows: the UI, the 'data' service, the 'monitor' service. These three components are all packed up into a single installer using [GitHub Actions](actions) and then when ready a [release](../releases/latest) is produced and the installer is added to the [release](../releases/latest).
+There are three main components to the Ziti Desktop Edge for Windows: the UI, the 'data' service, the 'monitor' service. These three components are all packed up into a single installer using [GitHub Actions](../actions) and then when ready a [release](../releases/latest) is produced and the installer is added to the [release](../releases/latest).
 
 This installer will silently install/upgrade all these components in a single operation.  If run manually, for example the very first time it is installed,  you will witness this process play out and be responsible for providing the appropriate responses.  After the software is installed there will be a UI application installed (Ziti Desktop Edge) and two Windows Services created and started: Ziti Desktop Edge Service (ziti) and Ziti Desktop Monitor Service (ziti-monitor).
 
