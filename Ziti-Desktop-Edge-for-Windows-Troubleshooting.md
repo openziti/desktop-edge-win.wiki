@@ -10,6 +10,14 @@ In general, the installation of the Ziti Desktop Edge for Windows goes smoothly.
 
 If the service fails during startup the Ziti Network will not be available and the UI will display a message indicating: "Service Not Started". To diagnose this issue, you must review two logs: ziti-tunnel.log and cziti.log. These logs will contain the reason the service did not start properly.
 
+There have been some users reporting that there are no logs in the normal location: `%windir%\system32\config\systemprofile\AppData\Roaming\NetFoundry`. If this is the case for you open the Windows Event Viewer and find all the events for the "Ziti Tunneler". One of these events will have information about where the log was written to. For example it will say: "Ziti Tunneler starting. log file located at C:\WINDOWS\system32\config\systemprofile\AppData\Roaming\NetFoundry\ziti-tunneler.log"
+
+Also make sure these common paths are set on your `PATH` environment variable:
+
+* %WINDIR%
+* %WINDIR%\System32
+* %WINDIR%\system32\WindowsPowerShell\v1.0
+
 # Usage:
 
 During usage if a service is not accessible it's most often (but not always) because of network configuration as opposed to a bug in the client. Here's a list of actions to perform to to troubleshoot a client that doesn't seem to be working.
@@ -55,6 +63,3 @@ Though clearly we aspire to never allow the service to crash we are still active
 `Get-NetIPInterface | ForEach-Object { Set-DnsClientServerAddress -InterfaceIndex $_.ifIndex -ResetServerAddresses }`
 This is a known issue which should not happen but can and does infrequently happen. We are working on resolving this issue in future releases.
 
-# Known Issues:
-
-* none
