@@ -51,9 +51,9 @@ The logs can all be collected using the UI by going to Main Menu -> Feedback. Yo
 If you get an error running the ps1 file - it's likely due to your execution policy. You should be able to work around this by running these two commands around `collect-logs.ps1`:
 
     $currentPolicy=$(Get-ExecutionPolicy)
-    Set-ExecutionPolicy RemoteSigned
-    Set-ExecutionPolicy $currentPolicy
-
+    Set-ExecutionPolicy RemoteSigned -Force
+    powershell -file "C:\Program Files (x86)\NetFoundry, Inc\Ziti Desktop Edge\collect-logs.ps1"
+    Set-ExecutionPolicy $currentPolicy -Force
 
 The log files from the service require administrator privilege to access and are located at: `%windir%\system32\config\systemprofile\AppData\Roaming\NetFoundry`
 
