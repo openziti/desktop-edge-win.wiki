@@ -6,8 +6,9 @@ If you can reliably recreate the issue fantastic! If not - try to get screen sho
 
 ## Gather *ALL* the logs!
 
-Step One - *TRY TO RUN* the `collect-logs.ps1` scripts!  The script may fail due to a bug or the user running the script might not have access to the proper folders. If that's the situation keep reading on. Depending on where the bug is and what your access level is you might have some issues doing that until issue [#201](https://github.com/openziti/desktop-edge-win/issues/201) is complete. Once this issue is complete - you will be able to get all these logs using the user space UI application.
+NOTE: By default the installation will be installed into `%ProgramFiles(x86)%\NetFoundry, Inc\Ziti Desktop Edge`. This is referred to below as "${InstallDirectory}"
 
+Step One - *TRY TO RUN* the `collect-logs.ps1` scripts!  The script may fail due to a bug or the user running the script might not have access to the proper folders. If that's the situation keep reading on. Depending on where the bug is and what your access level is you might have some issues doing that until issue [#201](https://github.com/openziti/desktop-edge-win/issues/201) is complete. Once this issue is complete - you will be able to get all these logs using the user space UI application.
 
 Here's a rundown of the various pieces of the Ziti Desktop Edge for Windows and where the logs are.
 
@@ -25,9 +26,11 @@ As stated above, the Ziti Desktop Edge for Windows solution contains a powershel
 
 The monitor service will watches the "data" service to verify the network is working properly and it also provides the automatic update functionality. If the automatic update functionality is not working the ziti-monitor logs are vital. Depending on how old the Ziti Desktop Edge for Windows is there are two locations to check for logs.
 
-NOTE: By default the installation will be installed into `%ProgramFiles(x86)%\NetFoundry, Inc\Ziti Desktop Edge`. This is referred to below as "${InstallDirectory}"
-
 * ${InstallDirectory}\ziti-monitor*log*
 * ${InstallDirectory}\logs\ZitiMonitorService\*
+
+## The UI
+
+The UI has logs too now which are found in ${InstallDirectory}\logs\UI with versions of Ziti Desktop Edge for Windows 1.5.+
 
 Please provide ALL these logs with any submission and when not possible to get them all, please ensure you get as many of these logs as possible.
