@@ -13,7 +13,7 @@ Here's the step by step of how to recover an identity:
 1. Locate all the json files in this folder and take note of them. It should looks something like: ![](https://github.com/openziti/desktop-edge-win/blob/master/doc/troubleshooting/list-all-json.png?raw=true)
 1. First thing - _*backup config.json*_ just in case. copy config.json to a file named config.json.beforefix. (This is your escape hatch file in case the following steps don't work for you)
 1. Open the config.json in your favorite text editor.
-1. You'll see a list of Identities in json format. Find all the "FingerPrint" values and copy them somewhere. They look like this:
+1. If there are identities in this config.json you'll see the in json format. Find all the "FingerPrint" values and copy them somewhere. They look like this:
 
         "Name": "my.identity.name.nere",
         "FingerPrint": "d8e6989918134c07c39858e33167ff851d788ddf",
