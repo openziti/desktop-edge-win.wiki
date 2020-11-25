@@ -36,3 +36,5 @@ Here's the step by step of how to recover an identity:
             "FingerPrint": "2755321d4d1eaf4c073cb2de16eeb7748940fe39",
             "Active": false
         },
+
+1. Now just start the `ziti` data service back up and wait a few seconds for it to start. Assuming you did everything properly your identity will show back up in the UI!
