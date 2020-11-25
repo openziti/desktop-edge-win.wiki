@@ -10,6 +10,13 @@ NOTE: By default the installation will be installed into `%ProgramFiles(x86)%\Ne
 
 Step One - *TRY TO RUN* the `collect-logs.ps1` scripts!  The script may fail due to a bug or the user running the script might not have access to the proper folders. If that's the situation keep reading on. Depending on where the bug is and what your access level is you might have some issues doing that until issue [#201](https://github.com/openziti/desktop-edge-win/issues/201) is complete. Once this issue is complete - you will be able to get all these logs using the user space UI application.
 
+If there's a problem with the script - you might need to set the execution policy temporarily. Run these commands to set the policy, run the script, then set it back to the previous policy level:
+
+    $currentPolicy=$(Get-ExecutionPolicy)
+    Set-ExecutionPolicy RemoteSigned -Force
+    powershell -file "C:\Program Files (x86)\NetFoundry, Inc\Ziti Desktop Edge\collect-logs.ps1"
+    Set-ExecutionPolicy $currentPolicy -Force
+
 Here's a rundown of the various pieces of the Ziti Desktop Edge for Windows and where the logs are.
 
 ## The Installer
