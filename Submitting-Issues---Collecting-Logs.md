@@ -14,7 +14,7 @@ If there's a problem with the script - you might need to set the execution polic
 
     $currentPolicy=$(Get-ExecutionPolicy)
     Set-ExecutionPolicy RemoteSigned -Force
-    powershell -file "C:\Program Files (x86)\NetFoundry, Inc\Ziti Desktop Edge\collect-logs.ps1"
+    powershell -file "${env:ProgramFiles(x86)}\NetFoundry, Inc\Ziti Desktop Edge\collect-logs.ps1"
     Set-ExecutionPolicy $currentPolicy -Force
 
 Here's a rundown of the various pieces of the Ziti Desktop Edge for Windows and where the logs are.
