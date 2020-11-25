@@ -18,7 +18,7 @@ Here's the step by step of how to recover an identity:
         "Name": "my.identity.name.nere",
         "FingerPrint": "d8e6989918134c07c39858e33167ff851d788ddf",
 
-1. Now compare the json files listed to the Identities. Your lost identity will look the same and will be listed in the folder but *WILL NOT* be listed in the config.json. Find the missing Identity and copy the file name.
+1. Now compare the json files listed to the Identities. Your lost identity will look the same and will be listed in the folder but *WILL NOT* be listed in the config.json. Find the missing Identity and copy the file name *without* the .json at the end. In my example shown above I'm copying only `2755321d4d1eaf4c073cb2de16eeb7748940fe39`.
 1. Now, make sure the `ziti` data service is stopped by pressing the 'big button' in the UI and verify the message in the UI tells you the service is stopped.
 1. Go back to the config.json and find this line: `  "Identities": [` (usually around line 4)
 1. Make a new entry under this with the following json. **WARNING** this is where you will need rudimentary json skill. **WARNING** If there are NO identities (the identities line like this with a CLOSING bracket: `"Identities": []`) you need to just copy and paste what's shown below **between** the brackets. 
