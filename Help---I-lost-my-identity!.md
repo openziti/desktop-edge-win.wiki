@@ -4,7 +4,7 @@ It is possible that the mechanism responsible for saving state has malfunctioned
 
 Here's how you can recover a "lost" identity.
 
-** WARNING **
+***WARNING***
 This is for technical users only and requires you to be an Administrator on the computer in order to perform these actions. You also should have rudimentary knowledge of json to perform these steps
 
 Here's the step by step of how to recover an identity:
