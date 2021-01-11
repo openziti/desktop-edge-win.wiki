@@ -8,9 +8,9 @@ In general, the installation of the Ziti Desktop Edge for Windows goes smoothly.
 
 # Service Startup:
 
-If the service fails during startup the Ziti Network will not be available and the UI will display a message indicating: "Service Not Started". To diagnose this issue, you must review two logs: ziti-tunnel.log and cziti.log. These logs will contain the reason the service did not start properly.
+If the service fails during startup the Ziti Network will not be available and the UI will display a message indicating: "Service Not Started". To diagnose this issue, you must review the ziti-tunnel.log. This log will contain the reason the service did not start properly.
 
-There have been some users reporting that there are no logs in the normal location: `%ProgramFiles(x86)%\NetFoundry, Inc\Ziti Desktop Edge\logs`. If this is the case for you open the Windows Event Viewer and find all the events for the "Ziti Tunneler". One of these events will have information about where the log was written to. For example it will say: "Ziti Tunneler starting. log file located at C:\WINDOWS\system32\config\systemprofile\AppData\Roaming\NetFoundry\ziti-tunneler.log"
+There have been some users reporting that there are no logs in the normal location: `%ProgramFiles(x86)%\NetFoundry, Inc\Ziti Desktop Edge\logs`. If this is the case for you open the Windows Event Viewer and find all the events for the "Ziti Tunneler". One of these events will have information about where the log was written to. For example it will tell you the location: `Ziti Tunneler starting. log file located at C:\Program Files (x86)\NetFoundry, Inc\Ziti Desktop Edge\logs\service\ziti-tunneler.log`
 
 Also make sure these common paths are set on your `PATH` environment variable:
 
@@ -34,7 +34,7 @@ During usage if a service is not accessible it's most often (but not always) bec
 
 ## Advanced Troubleshooting:
 
-1. The most difficult error to troubleshoot is when the policies in place do not allow for the client to connect to any edge routers. Currently this error will only be seen in the `cziti.log`. This line will be shown: 
+1. The most difficult error to troubleshoot is when the policies in place do not allow for the client to connect to any edge routers. This line will be shown: 
 
     [     3715.881] ERROR   ziti-sdk:deps/ziti-sdk-c/library/connect.c:230 connect_get_net_session_cb(): failed to load service[httpbin_preupdate_name_change]: NO_EDGE_ROUTERS_AVAILABLE(No edge routers are assigned and online to handle the requested connection)
 
