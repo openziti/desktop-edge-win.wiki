@@ -10,7 +10,7 @@ In general, the installation of the Ziti Desktop Edge for Windows goes smoothly.
 
 If the service fails during startup the Ziti Network will not be available and the UI will display a message indicating: "Service Not Started". To diagnose this issue, you must review two logs: ziti-tunnel.log and cziti.log. These logs will contain the reason the service did not start properly.
 
-There have been some users reporting that there are no logs in the normal location: `%windir%\system32\config\systemprofile\AppData\Roaming\NetFoundry`. If this is the case for you open the Windows Event Viewer and find all the events for the "Ziti Tunneler". One of these events will have information about where the log was written to. For example it will say: "Ziti Tunneler starting. log file located at C:\WINDOWS\system32\config\systemprofile\AppData\Roaming\NetFoundry\ziti-tunneler.log"
+There have been some users reporting that there are no logs in the normal location: `%ProgramFiles(x86)%\NetFoundry, Inc\Ziti Desktop Edge\logs`. If this is the case for you open the Windows Event Viewer and find all the events for the "Ziti Tunneler". One of these events will have information about where the log was written to. For example it will say: "Ziti Tunneler starting. log file located at C:\WINDOWS\system32\config\systemprofile\AppData\Roaming\NetFoundry\ziti-tunneler.log"
 
 Also make sure these common paths are set on your `PATH` environment variable:
 
@@ -55,7 +55,7 @@ If you get an error running the ps1 file - it's likely due to your execution pol
     powershell -file "C:\Program Files (x86)\NetFoundry, Inc\Ziti Desktop Edge\collect-logs.ps1"
     Set-ExecutionPolicy $currentPolicy -Force
 
-The log files from the service require administrator privilege to access and are located at: `%windir%\system32\config\systemprofile\AppData\Roaming\NetFoundry`
+The log files from the service are located at: `%ProgramFiles(x86)%\NetFoundry, Inc\Ziti Desktop Edge\logs\service`
 
 # No Network Access (apparently) after Ziti Service Crash
 
