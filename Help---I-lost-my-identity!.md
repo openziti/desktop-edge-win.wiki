@@ -1,5 +1,8 @@
+---------
+
 **NOTE:** As of Jan-2021 this problem is expected to be resolved and is performed automatically. "Orphaned" identities are discovered and restored automatically.
 
+---------
 
 Ugh. I'm really sorry to hear this. We try to make bug-free code but, it happens... The good news is that you probably **did NOT** lose your identity! The only time you can *actually* lose your identity is if you press the "forget identity" button from the UI!
 
