@@ -42,22 +42,15 @@ During usage if a service is not accessible it's most often (but not always) bec
 
 1. Look through the logs to see if there are any ERROR or WARNING messages that stand out - file an issue accordingly
 1. Make sure the version of the controller is the same as the version of the router. Older routers with newer controllers or vice versa can sometimes contain incompatibilities. To rule these out it's best to ensure the versions are the same.
-1. Verify the type of termination of the service in question. Is it router-terminated or hosted by an identity? Are the router/identity online? If hosted by an identity - is the identity connected? Can the router/identity dial the service? If not you will see an error such as: `lib/ziti_tunnel_cbs.c:25 on_ziti_connect(): ziti dial failed: Connection closed`
+1. Verify the type of termination of the service in question. Is it router-terminated or hosted by an identity? Are the router/identity online? If hosted by an identity - is the identity connected? Can the router/identity dial the service? If not you will see an error such as: `lib/ziti_tunnel_cbs.c:25 on_ziti_connect(): ziti dial failed: Connection closed`. 
 
 # Log Files:
 
-The logs can all be collected using the UI by going to Main Menu -> Feedback. You'll get the latest logs attached to an email ready to be sent off for support. Sometimes more logs might be required. These logs can be collected by running the `collect-logs.ps1` script located in the installation folder of the Ziti Desktop Edge for Windows.
+The logs can all be collected using the UI by going to Main Menu -> Feedback. An email will pop up containing a zip of the logs you've just collected. If you have no email client you'll be prompted to pick an email client. If you don't the logs will still be available for you at: `%ProgramFiles(x86)%\NetFoundry, Inc\Ziti Desktop Edge\logs` to collect manually. Collect the one with the timestamp that should be "seconds" away from when you pressed "Feedback". You can change the 'from' address in the email and then send the logs to whomever you like for support. 
 
-If you get an error running the ps1 file - it's likely due to your execution policy. You should be able to work around this by running these two commands around `collect-logs.ps1`:
+As another reminder, the log files from are always available at: `%ProgramFiles(x86)%\NetFoundry, Inc\Ziti Desktop Edge\logs`
 
-    $currentPolicy=$(Get-ExecutionPolicy)
-    Set-ExecutionPolicy RemoteSigned -Force
-    powershell -file "C:\Program Files (x86)\NetFoundry, Inc\Ziti Desktop Edge\collect-logs.ps1"
-    Set-ExecutionPolicy $currentPolicy -Force
-
-The log files from the service are located at: `%ProgramFiles(x86)%\NetFoundry, Inc\Ziti Desktop Edge\logs\service`
-
-# No Network Access (apparently) after Ziti Service Crash
+# No Network Access (apparently) after Ziti Service Crash [Only if AddDNS flag is set]
 
 Though clearly we aspire to never allow the service to crash we are still actively and heavily developing features. Sometimes this forward progress results in hard crashes in the ziti service. If this occurs _and_ if you change networks so that the previous DNS server does not exist you may experience a situation where it appears that you have no network access whatsoever. If that occurs run this powershell snippet to reset your network interfaces:
 `Get-NetIPInterface | ForEach-Object { Set-DnsClientServerAddress -InterfaceIndex $_.ifIndex -ResetServerAddresses }`
